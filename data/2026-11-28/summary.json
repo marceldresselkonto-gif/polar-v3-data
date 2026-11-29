@@ -1,28 +1,28 @@
 {
   "date": "2026-11-28",
-  "fetched_at": "2026-11-28T23:32:35.803434+01:00",
+  "fetched_at": "2026-11-29T17:27:37.626500+01:00",
   "data_status": {
-    "daily_energy_complete": false,
-    "status": "provisional",
+    "daily_energy_complete": true,
+    "status": "complete",
     "missing_required_fields": [],
-    "note": "Laufender Tag: vorlaeufiger Stand; beim Tagesabschluss erneut abgleichen."
+    "note": "Vortag für Kalorien-/Aktivitätsauswertung vollständig."
   },
   "daily_activity": {
-    "total_calories_kcal": 2940,
-    "active_calories_kcal": 1470,
-    "steps": 8806,
-    "activity_goal_pct": 124.97,
-    "active_duration": "PT5H",
-    "inactive_duration": "PT5H3M30S",
-    "distance_km": 6.23,
+    "total_calories_kcal": 3809,
+    "active_calories_kcal": 1763,
+    "steps": 10336,
+    "activity_goal_pct": 136.79,
+    "active_duration": "PT7H4M",
+    "inactive_duration": "PT6H21M",
+    "distance_km": 7.114,
     "inactivity_alert_count": 0,
     "source": "Polar v3 daily activity summary"
   },
   "continuous_hr": {
-    "samples": 2433,
+    "samples": 3602,
     "min_bpm": 60,
-    "avg_bpm": 80.4,
-    "max_bpm": 101
+    "avg_bpm": 84.0,
+    "max_bpm": 123
   },
   "training_sessions": [
     {
@@ -84,9 +84,9 @@
     "nightly_recharge_v3": 200
   },
   "closure_gate": {
-    "status": "DAY_IN_PROGRESS",
+    "status": "WAITING_FOR_POLAR_SYNC",
     "ready_for_day_close": false,
-    "reason": "Der laufende Kalendertag ist noch nicht abgeschlossen.",
+    "reason": "Vorheriger Snapshot war noch unvollständig; Stabilitätsbestätigung fehlt.",
     "stable_for_minutes": null,
     "required_stable_minutes": 30
   }
