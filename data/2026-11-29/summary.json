@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "fetched_at": "2026-12-01T08:09:23.036656+01:00",
+  "fetched_at": "2026-12-02T05:53:49.593945+01:00",
   "data_status": {
     "daily_energy_complete": true,
     "status": "complete",
@@ -19,7 +19,7 @@
     "source": "Polar v3 daily activity summary"
   },
   "continuous_hr": {
-    "samples": 13557,
+    "samples": 13565,
     "min_bpm": 53,
     "avg_bpm": 86.4,
     "max_bpm": 123
@@ -87,7 +87,7 @@
     "status": "READY",
     "ready_for_day_close": true,
     "reason": "Zwei vollständige, unveränderte Polar-Snapshots mit ausreichendem Zeitabstand bestätigt.",
-    "stable_for_minutes": 181.1,
+    "stable_for_minutes": 1304.4,
     "required_stable_minutes": 30
   }
 }
