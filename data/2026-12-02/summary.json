@@ -1,32 +1,71 @@
 {
   "date": "2026-12-02",
-  "fetched_at": "2026-12-02T12:57:25.345655+01:00",
+  "fetched_at": "2026-12-02T15:00:48.994989+01:00",
   "data_status": {
     "daily_energy_complete": false,
     "status": "provisional",
-    "missing_required_fields": [
-      "total_calories_kcal",
-      "steps",
-      "activity_goal_pct"
-    ],
+    "missing_required_fields": [],
     "note": "Laufender Tag: vorlaeufiger Stand; beim Tagesabschluss erneut abgleichen."
   },
   "daily_activity": {
-    "steps": null,
-    "source": "Polar v4 activity samples"
+    "total_calories_kcal": 684,
+    "active_calories_kcal": 39,
+    "steps": 86,
+    "activity_goal_pct": 1.3,
+    "active_duration": "PT12M",
+    "inactive_duration": "PT0S",
+    "distance_km": 0.043,
+    "inactivity_alert_count": 0,
+    "source": "Polar v3 daily activity summary"
   },
-  "continuous_hr": {},
+  "continuous_hr": {
+    "samples": 86,
+    "min_bpm": 62,
+    "avg_bpm": 76.2,
+    "max_bpm": 86
+  },
   "training_sessions": [],
   "training_calories_total_kcal": 0,
-  "sleep": null,
-  "nightly_recharge": {
-    "nightlyRechargeResults": []
+  "sleep": {
+    "sleep_start_time": "2026-12-01T23:21:08.599-05:00",
+    "sleep_end_time": "2026-12-02T07:00:38.599-05:00",
+    "sleep_score": 85,
+    "sleep_charge": 5,
+    "sleep_rating": 0,
+    "continuity": 3.8,
+    "continuity_class": 3,
+    "total_sleep_min": 431.0,
+    "light_sleep_min": 251.0,
+    "deep_sleep_min": 66.5,
+    "rem_sleep_min": 113.5,
+    "interruptions_min": 28.5,
+    "sleep_cycles": 7,
+    "sleep_goal_min": 450.0,
+    "duration_score": 94.875,
+    "solidity_score": 72.1614,
+    "regeneration_score": 91.6757
   },
-  "physical_info": null,
+  "nightly_recharge": {
+    "nightly_recharge_status": 2,
+    "ans_charge": -6.9,
+    "ans_charge_status": 1,
+    "night_hr_avg_bpm": 78,
+    "night_hrv_rmssd_ms": 29,
+    "breathing_rate_avg": 14.0,
+    "beat_to_beat_avg_ms": 765
+  },
+  "physical_info": {
+    "weight_kg": 95,
+    "height_cm": 186,
+    "max_hr_bpm": null,
+    "resting_hr_bpm": null,
+    "vo2max": null,
+    "training_background": "TRAINING_BACKGROUND_FREQUENT"
+  },
   "source_status": {
-    "daily_activity_v3": 204,
-    "sleep_v3": 404,
-    "nightly_recharge_v3": 404
+    "daily_activity_v3": 200,
+    "sleep_v3": 200,
+    "nightly_recharge_v3": 200
   },
   "closure_gate": {
     "status": "DAY_IN_PROGRESS",
