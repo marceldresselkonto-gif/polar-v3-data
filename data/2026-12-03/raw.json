@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "fetched_at": "2026-12-03T17:01:59.439985+01:00",
+  "fetched_at": "2026-12-03T19:21:55.212307+01:00",
   "activity": {
     "activityDays": [
       {
@@ -443,6 +443,76 @@
                   {
                     "activityClass": "ACTIVITY_CLASS_NON_WEAR",
                     "time": "16:35:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:52:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SLEEP",
+                    "time": "16:55:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:57:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SLEEP",
+                    "time": "16:58:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "17:01:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "17:03:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "17:09:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "17:22:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "17:23:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "17:24:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "17:26:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "17:30:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "17:32:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "17:35:30",
                     "factor": 1.0
                   }
                 ],
@@ -1458,7 +1528,61 @@
                     0,
                     0,
                     14,
-                    0
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    4,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    4,
+                    0,
+                    2,
+                    8,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    2,
+                    6,
+                    12,
+                    4,
+                    10,
+                    0,
+                    8,
+                    2,
+                    0,
+                    10,
+                    68,
+                    12,
+                    16
                   ]
                 },
                 "metSamples": {
@@ -3480,7 +3604,114 @@
                     1.75,
                     4.25,
                     2.375,
-                    1.375
+                    1.375,
+                    1.125,
+                    1.875,
+                    2.125,
+                    0.875,
+                    0.875,
+                    1.625,
+                    1.0,
+                    1.0,
+                    1.125,
+                    1.375,
+                    0.875,
+                    0.875,
+                    0.875,
+                    1.5,
+                    1.75,
+                    1.375,
+                    0.875,
+                    0.875,
+                    0.875,
+                    2.5,
+                    1.75,
+                    1.75,
+                    2.0,
+                    1.75,
+                    2.0,
+                    2.0,
+                    2.625,
+                    1.875,
+                    1.125,
+                    1.75,
+                    1.875,
+                    1.375,
+                    1.25,
+                    1.5,
+                    1.25,
+                    1.0,
+                    1.0,
+                    1.375,
+                    1.25,
+                    1.375,
+                    1.0,
+                    1.125,
+                    1.25,
+                    1.25,
+                    1.5,
+                    1.875,
+                    1.625,
+                    1.875,
+                    1.625,
+                    1.0,
+                    1.75,
+                    1.375,
+                    1.5,
+                    1.25,
+                    1.5,
+                    1.875,
+                    1.625,
+                    2.25,
+                    1.625,
+                    1.375,
+                    1.25,
+                    2.0,
+                    2.875,
+                    2.5,
+                    1.5,
+                    1.0,
+                    1.0,
+                    1.375,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.5,
+                    1.5,
+                    2.375,
+                    2.0,
+                    1.375,
+                    1.25,
+                    1.0,
+                    1.25,
+                    1.75,
+                    1.25,
+                    1.125,
+                    2.375,
+                    2.5,
+                    1.875,
+                    2.125,
+                    2.625,
+                    2.75,
+                    1.875,
+                    3.125,
+                    2.5,
+                    2.625,
+                    1.625,
+                    1.875,
+                    2.75,
+                    1.375,
+                    2.25,
+                    2.375,
+                    1.125,
+                    2.125,
+                    2.375,
+                    3.5,
+                    4.125,
+                    4.125,
+                    2.375,
+                    2.875
                   ]
                 }
               }
@@ -3497,7 +3728,7 @@
         "deviceRef": {
           "deviceId": "0e030000-0084-0000-0000-00001d96a23a"
         },
-        "state": 361910821,
+        "state": 344510033,
         "samples": [
           {
             "heartRate": 77,
@@ -9643,6 +9874,56 @@
             "heartRate": 82,
             "offsetMillis": 60433000,
             "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 77,
+            "offsetMillis": 60733000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 61033000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 61334000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 61634000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 61934000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 79,
+            "offsetMillis": 62234000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 77,
+            "offsetMillis": 62534000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 79,
+            "offsetMillis": 62834000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 63134000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 78,
+            "offsetMillis": 63434000,
+            "triggerType": "TRIGGER_TIMED_247"
           }
         ]
       }
@@ -9856,6 +10137,30 @@
           {
             "startOffset": 55225003,
             "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 58975003,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 60355003,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 60745003,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 60865003,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 60925003,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 61015003,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
           }
         ]
       }
@@ -9866,20 +10171,20 @@
   },
   "daily_activity_summary_v3": {
     "start_time": "2026-12-03T00:00",
-    "end_time": "2026-12-03T16:48",
-    "active_duration": "PT11H47M30S",
-    "inactive_duration": "PT4H18M30S",
-    "daily_activity": 26.13,
-    "calories": 2215,
-    "active_calories": 784,
-    "steps": 3955,
+    "end_time": "2026-12-03T17:41:30",
+    "active_duration": "PT12H8M",
+    "inactive_duration": "PT4H43M",
+    "daily_activity": 27.58,
+    "calories": 2350,
+    "active_calories": 840,
+    "steps": 4125,
     "inactivity_alert_count": 0,
-    "distance_from_steps": 2618.79,
+    "distance_from_steps": 2703.35,
     "samples": {
       "date": "2026-12-03",
       "steps": {
         "interval_ms": 60000,
-        "total_steps": 3955,
+        "total_steps": 4125,
         "samples": [
           {
             "steps": 0,
@@ -10732,6 +11037,94 @@
           {
             "steps": 0,
             "timestamp": "2026-12-03T16:47"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2026-12-03T16:59"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-03T17:00"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2026-12-03T17:16"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-03T17:17"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-03T17:18"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-03T17:19"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-03T17:20"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-03T17:25"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-03T17:26"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-03T17:29"
+          },
+          {
+            "steps": 6,
+            "timestamp": "2026-12-03T17:30"
+          },
+          {
+            "steps": 12,
+            "timestamp": "2026-12-03T17:31"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2026-12-03T17:32"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-03T17:33"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-03T17:34"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-03T17:35"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-03T17:36"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-03T17:37"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-03T17:38"
+          },
+          {
+            "steps": 68,
+            "timestamp": "2026-12-03T17:39"
+          },
+          {
+            "steps": 12,
+            "timestamp": "2026-12-03T17:40"
+          },
+          {
+            "steps": 16,
+            "timestamp": "2026-12-03T17:41"
           }
         ]
       },
@@ -11064,6 +11457,62 @@
           {
             "timestamp": "2026-12-03T16:35",
             "zone": "NON_WEAR"
+          },
+          {
+            "timestamp": "2026-12-03T16:52",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-03T16:55:30",
+            "zone": "SLEEP"
+          },
+          {
+            "timestamp": "2026-12-03T16:57",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-03T16:58",
+            "zone": "SLEEP"
+          },
+          {
+            "timestamp": "2026-12-03T17:01",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-03T17:03:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-03T17:09:30",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-03T17:22",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-03T17:23:30",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-03T17:24:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-03T17:26:30",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-03T17:30:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-03T17:32",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-03T17:35:30",
+            "zone": "LIGHT"
           }
         ]
       },
