@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-03",
+  "fetched_at": "2026-12-03T10:20:41.731983+01:00",
+  "data_status": {
+    "daily_energy_complete": false,
+    "status": "provisional",
+    "missing_required_fields": [],
+    "note": "Laufender Tag: vorlaeufiger Stand; beim Tagesabschluss erneut abgleichen."
+  },
+  "daily_activity": {
+    "total_calories_kcal": 967,
+    "active_calories_kcal": 200,
+    "steps": 2124,
+    "activity_goal_pct": 11.72,
+    "active_duration": "PT6H46M",
+    "inactive_duration": "PT2H18M",
+    "distance_km": 1.613,
+    "inactivity_alert_count": 0,
+    "source": "Polar v3 daily activity summary"
+  },
+  "continuous_hr": {
+    "samples": 1144,
+    "min_bpm": 58,
+    "avg_bpm": 78.1,
+    "max_bpm": 87
+  },
+  "training_sessions": [],
+  "training_calories_total_kcal": 0,
+  "sleep": null,
+  "nightly_recharge": {
+    "nightlyRechargeResults": []
+  },
+  "physical_info": {
+    "weight_kg": 95,
+    "height_cm": 186,
+    "max_hr_bpm": null,
+    "resting_hr_bpm": null,
+    "vo2max": null,
+    "training_background": "TRAINING_BACKGROUND_FREQUENT"
+  },
+  "source_status": {
+    "daily_activity_v3": 200,
+    "sleep_v3": 404,
+    "nightly_recharge_v3": 404
+  },
+  "closure_gate": {
+    "status": "DAY_IN_PROGRESS",
+    "ready_for_day_close": false,
+    "reason": "Der laufende Kalendertag ist noch nicht abgeschlossen.",
+    "stable_for_minutes": null,
+    "required_stable_minutes": 30
+  }
+}
