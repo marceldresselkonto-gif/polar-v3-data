@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "fetched_at": "2026-12-05T22:26:38.517821+01:00",
+  "fetched_at": "2026-12-05T23:45:09.979675+01:00",
   "data_status": {
     "daily_energy_complete": false,
     "status": "provisional",
@@ -8,20 +8,20 @@
     "note": "Laufender Tag: vorlaeufiger Stand; beim Tagesabschluss erneut abgleichen."
   },
   "daily_activity": {
-    "total_calories_kcal": 2810,
-    "active_calories_kcal": 984,
-    "steps": 6251,
-    "activity_goal_pct": 42.8,
-    "active_duration": "PT6H31M30S",
-    "inactive_duration": "PT4H30M",
-    "distance_km": 4.118,
+    "total_calories_kcal": 2944,
+    "active_calories_kcal": 1028,
+    "steps": 6359,
+    "activity_goal_pct": 44.25,
+    "active_duration": "PT6H46M",
+    "inactive_duration": "PT5H13M",
+    "distance_km": 4.171,
     "inactivity_alert_count": 0,
     "source": "Polar v3 daily activity summary"
   },
   "continuous_hr": {
-    "samples": 2090,
+    "samples": 2102,
     "min_bpm": 50,
-    "avg_bpm": 77.7,
+    "avg_bpm": 77.8,
     "max_bpm": 98
   },
   "training_sessions": [],
