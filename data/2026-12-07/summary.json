@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-07",
+  "fetched_at": "2026-12-07T21:57:46.074108+01:00",
+  "data_status": {
+    "daily_energy_complete": false,
+    "status": "provisional",
+    "missing_required_fields": [],
+    "note": "Laufender Tag: vorlaeufiger Stand; beim Tagesabschluss erneut abgleichen."
+  },
+  "daily_activity": {
+    "total_calories_kcal": 2249,
+    "active_calories_kcal": 712,
+    "steps": 5035,
+    "activity_goal_pct": 32.43,
+    "active_duration": "PT4H16M30S",
+    "inactive_duration": "PT5H11M30S",
+    "distance_km": 3.456,
+    "inactivity_alert_count": 0,
+    "source": "Polar v3 daily activity summary"
+  },
+  "continuous_hr": {
+    "samples": 2364,
+    "min_bpm": 47,
+    "avg_bpm": 80.0,
+    "max_bpm": 98
+  },
+  "training_sessions": [],
+  "training_calories_total_kcal": 0,
+  "sleep": {
+    "sleep_start_time": "2026-12-07T01:34:27.074+01:00",
+    "sleep_end_time": "2026-12-07T07:48:57.074+01:00",
+    "sleep_score": 76,
+    "sleep_charge": 4,
+    "sleep_rating": 0,
+    "continuity": 3.0,
+    "continuity_class": 3,
+    "total_sleep_min": 356.0,
+    "light_sleep_min": 206.5,
+    "deep_sleep_min": 67.5,
+    "rem_sleep_min": 82.0,
+    "interruptions_min": 18.5,
+    "sleep_cycles": 5,
+    "sleep_goal_min": 450.0,
+    "duration_score": 48.4583,
+    "solidity_score": 81.9669,
+    "regeneration_score": 93.065
+  },
+  "nightly_recharge": {
+    "nightly_recharge_status": 5,
+    "ans_charge": 0.2,
+    "ans_charge_status": 3,
+    "night_hr_avg_bpm": 75,
+    "night_hrv_rmssd_ms": 29,
+    "breathing_rate_avg": 13.3,
+    "beat_to_beat_avg_ms": 798
+  },
+  "physical_info": {
+    "weight_kg": 95,
+    "height_cm": 186,
+    "max_hr_bpm": null,
+    "resting_hr_bpm": null,
+    "vo2max": null,
+    "training_background": "TRAINING_BACKGROUND_FREQUENT"
+  },
+  "source_status": {
+    "daily_activity_v3": 200,
+    "sleep_v3": 200,
+    "nightly_recharge_v3": 200
+  },
+  "closure_gate": {
+    "status": "DAY_IN_PROGRESS",
+    "ready_for_day_close": false,
+    "reason": "Der laufende Kalendertag ist noch nicht abgeschlossen.",
+    "stable_for_minutes": null,
+    "required_stable_minutes": 30
+  }
+}
