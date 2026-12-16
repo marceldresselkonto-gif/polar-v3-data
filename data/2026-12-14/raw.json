@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "fetched_at": "2026-12-16T19:15:37.025862+01:00",
+  "fetched_at": "2026-12-16T20:59:30.920911+01:00",
   "activity": {
     "activityDays": [
       {
@@ -18159,6 +18159,38 @@
           },
           {
             "startOffset": 67479380,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 67989380,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 68139380,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 68229380,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 69039380,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 69099380,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 69219380,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 69309380,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 69369380,
             "newState": "SLEEP_WAKE_STATE_SLEEP"
           }
         ]
