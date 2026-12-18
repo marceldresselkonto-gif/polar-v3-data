@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "fetched_at": "2026-12-18T17:24:56.460360+01:00",
+  "fetched_at": "2026-12-18T19:19:43.742912+01:00",
   "activity": {
     "activityDays": [
       {
@@ -5067,6 +5067,91 @@
                     "activityClass": "ACTIVITY_CLASS_SEDENTARY",
                     "time": "17:09:30",
                     "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "17:29:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "17:31:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "17:35:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "17:44:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "17:45:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_CONTINUOUS_MODERATE",
+                    "time": "17:47:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "17:49:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_CONTINUOUS_MODERATE",
+                    "time": "18:01:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "18:03:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "18:08:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "18:23:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "18:24:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "18:37:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_CONTINUOUS_MODERATE",
+                    "time": "18:37:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "18:39:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "18:46:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "19:01:00",
+                    "factor": 1.0
                   }
                 ],
                 "inactivityInfos": [],
@@ -6113,7 +6198,112 @@
                     0,
                     0,
                     0,
-                    0
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    12,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    12,
+                    0,
+                    4,
+                    2,
+                    6,
+                    12,
+                    22,
+                    12,
+                    2,
+                    2,
+                    14,
+                    8,
+                    6,
+                    10,
+                    20,
+                    12,
+                    12,
+                    12,
+                    4,
+                    6,
+                    12,
+                    14,
+                    8,
+                    6,
+                    6,
+                    14,
+                    36,
+                    28,
+                    20,
+                    4,
+                    2,
+                    28,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    6,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    14,
+                    28,
+                    14,
+                    36,
+                    22,
+                    14,
+                    16,
+                    6,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    6,
+                    0,
+                    10,
+                    0,
+                    2,
+                    16,
+                    8,
+                    8,
+                    14
                   ]
                 },
                 "metSamples": {
@@ -8198,7 +8388,216 @@
                     1.125,
                     1.25,
                     1.125,
-                    1.25
+                    1.25,
+                    1.25,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.125,
+                    2.5,
+                    2.25,
+                    1.5,
+                    1.25,
+                    1.375,
+                    1.375,
+                    1.25,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.75,
+                    3.875,
+                    1.75,
+                    1.25,
+                    1.75,
+                    2.625,
+                    2.25,
+                    1.875,
+                    2.25,
+                    2.25,
+                    2.375,
+                    2.375,
+                    2.625,
+                    3.375,
+                    2.875,
+                    3.0,
+                    2.375,
+                    1.75,
+                    1.625,
+                    1.625,
+                    1.625,
+                    1.875,
+                    1.875,
+                    2.125,
+                    1.875,
+                    3.0,
+                    4.25,
+                    3.25,
+                    1.875,
+                    3.0,
+                    3.75,
+                    2.875,
+                    2.5,
+                    3.0,
+                    3.5,
+                    2.75,
+                    3.25,
+                    3.0,
+                    2.25,
+                    2.375,
+                    2.875,
+                    3.25,
+                    2.625,
+                    2.625,
+                    2.875,
+                    3.0,
+                    2.25,
+                    2.0,
+                    2.5,
+                    2.25,
+                    2.75,
+                    2.625,
+                    2.75,
+                    3.75,
+                    3.625,
+                    3.5,
+                    4.125,
+                    3.0,
+                    3.5,
+                    1.75,
+                    2.375,
+                    1.625,
+                    2.375,
+                    3.375,
+                    3.375,
+                    2.625,
+                    1.0,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.375,
+                    1.25,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.125,
+                    1.0,
+                    1.625,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.5,
+                    1.125,
+                    1.25,
+                    1.625,
+                    1.5,
+                    1.25,
+                    1.625,
+                    2.125,
+                    1.875,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.25,
+                    1.5,
+                    1.125,
+                    1.5,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.375,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.25,
+                    1.0,
+                    1.0,
+                    3.25,
+                    4.375,
+                    3.0,
+                    3.375,
+                    2.75,
+                    2.5,
+                    3.25,
+                    3.5,
+                    3.25,
+                    2.875,
+                    3.125,
+                    2.75,
+                    4.0,
+                    3.125,
+                    2.25,
+                    1.75,
+                    1.375,
+                    1.375,
+                    1.75,
+                    1.25,
+                    1.25,
+                    1.25,
+                    1.0,
+                    1.5,
+                    1.0,
+                    1.0,
+                    1.25,
+                    1.25,
+                    1.25,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.125,
+                    1.5,
+                    1.25,
+                    1.5,
+                    1.5,
+                    1.5,
+                    1.375,
+                    1.25,
+                    1.0,
+                    1.125,
+                    1.0,
+                    1.75,
+                    1.0,
+                    2.25,
+                    2.5,
+                    2.125,
+                    1.75,
+                    2.0,
+                    2.375,
+                    1.875,
+                    1.125,
+                    1.5,
+                    2.0,
+                    2.125,
+                    2.75,
+                    2.25,
+                    2.5,
+                    2.5,
+                    1.625,
+                    3.375,
+                    2.625
                   ]
                 }
               }
@@ -8754,7 +9153,7 @@
         "deviceRef": {
           "deviceId": "0e030000-0084-0000-0000-00001d96a23a"
         },
-        "state": 1559415243,
+        "state": 595462566,
         "samples": [
           {
             "heartRate": 79,
@@ -18795,6 +19194,111 @@
             "heartRate": 82,
             "offsetMillis": 62166000,
             "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 83,
+            "offsetMillis": 62467000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 81,
+            "offsetMillis": 62767000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 63067000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 79,
+            "offsetMillis": 63367000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 79,
+            "offsetMillis": 63667000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 73,
+            "offsetMillis": 63968000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 71,
+            "offsetMillis": 64268000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 71,
+            "offsetMillis": 64568000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 72,
+            "offsetMillis": 64868000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 84,
+            "offsetMillis": 65169000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 85,
+            "offsetMillis": 65469000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 83,
+            "offsetMillis": 65770000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 82,
+            "offsetMillis": 66070000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 83,
+            "offsetMillis": 66369000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 81,
+            "offsetMillis": 66669000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 81,
+            "offsetMillis": 66970000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 67270000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 78,
+            "offsetMillis": 67569000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 79,
+            "offsetMillis": 67869000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 68170000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 74,
+            "offsetMillis": 68469000,
+            "triggerType": "TRIGGER_TIMED_247"
           }
         ]
       }
@@ -19616,6 +20120,58 @@
           {
             "startOffset": 61904210,
             "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 62084210,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 62144210,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 62234210,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 62354210,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 62564210,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 64904210,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 64994210,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 65144210,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 65474210,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 66134210,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 66314210,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 66434210,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 66554210,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
           }
         ]
       }
