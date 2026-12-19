@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "fetched_at": "2026-12-19T14:29:59.666933+01:00",
+  "fetched_at": "2026-12-19T16:32:24.437783+01:00",
   "activity": {
     "activityDays": [
       {
@@ -279,6 +279,36 @@
                   {
                     "activityClass": "ACTIVITY_CLASS_LIGHT",
                     "time": "14:13:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_CONTINUOUS_MODERATE",
+                    "time": "14:19:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "14:20:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_CONTINUOUS_MODERATE",
+                    "time": "14:21:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "14:22:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "15:35:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "15:36:30",
                     "factor": 1.0
                   }
                 ],
@@ -1141,6 +1171,111 @@
                     0,
                     0,
                     100,
+                    0,
+                    108,
+                    4,
+                    4,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    10,
+                    8,
+                    2,
+                    8,
+                    0,
+                    2,
+                    12,
+                    4,
+                    2,
+                    8,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    4,
+                    28,
+                    2,
+                    16,
+                    6,
+                    12,
+                    0,
+                    2,
+                    14,
+                    0,
+                    0,
+                    14,
+                    8,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    10,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    4,
+                    0,
                     0
                   ]
                 },
@@ -2858,7 +2993,216 @@
                     3.75,
                     4.5,
                     1.25,
-                    1.625
+                    1.625,
+                    5.375,
+                    2.75,
+                    2.875,
+                    3.0,
+                    1.875,
+                    2.0,
+                    1.875,
+                    1.75,
+                    1.875,
+                    1.875,
+                    1.875,
+                    2.0,
+                    2.25,
+                    2.25,
+                    2.125,
+                    2.25,
+                    2.25,
+                    2.25,
+                    2.25,
+                    2.375,
+                    2.125,
+                    2.0,
+                    2.25,
+                    2.125,
+                    2.125,
+                    2.0,
+                    2.125,
+                    2.25,
+                    2.25,
+                    2.25,
+                    2.25,
+                    2.125,
+                    2.25,
+                    1.875,
+                    2.25,
+                    2.25,
+                    2.375,
+                    2.375,
+                    2.125,
+                    2.125,
+                    1.875,
+                    1.875,
+                    1.875,
+                    1.875,
+                    2.25,
+                    2.5,
+                    2.25,
+                    2.125,
+                    2.5,
+                    2.25,
+                    2.5,
+                    2.375,
+                    2.375,
+                    2.625,
+                    2.5,
+                    2.0,
+                    2.25,
+                    2.25,
+                    2.125,
+                    2.125,
+                    2.0,
+                    2.5,
+                    2.5,
+                    2.5,
+                    2.25,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.375,
+                    2.5,
+                    2.25,
+                    2.375,
+                    2.0,
+                    2.0,
+                    2.125,
+                    2.0,
+                    2.125,
+                    2.125,
+                    2.0,
+                    2.25,
+                    2.25,
+                    2.0,
+                    2.0,
+                    2.375,
+                    2.375,
+                    2.125,
+                    2.25,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.25,
+                    2.125,
+                    2.0,
+                    2.125,
+                    2.125,
+                    1.875,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.375,
+                    2.25,
+                    2.25,
+                    2.125,
+                    2.25,
+                    2.125,
+                    2.375,
+                    2.25,
+                    2.0,
+                    2.125,
+                    2.0,
+                    2.125,
+                    1.875,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.0,
+                    2.375,
+                    2.5,
+                    2.125,
+                    2.25,
+                    2.25,
+                    2.125,
+                    1.875,
+                    2.125,
+                    2.375,
+                    2.25,
+                    2.25,
+                    2.0,
+                    2.0,
+                    2.25,
+                    2.125,
+                    2.375,
+                    1.875,
+                    2.0,
+                    2.0,
+                    2.375,
+                    2.25,
+                    1.625,
+                    2.125,
+                    1.875,
+                    1.75,
+                    1.75,
+                    1.625,
+                    1.875,
+                    1.75,
+                    1.625,
+                    1.75,
+                    1.625,
+                    1.5,
+                    2.0,
+                    2.0,
+                    2.25,
+                    1.875,
+                    1.75,
+                    1.75,
+                    1.75,
+                    2.125,
+                    2.0,
+                    1.875,
+                    2.125,
+                    2.25,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.25,
+                    2.375,
+                    2.375,
+                    2.0,
+                    2.0,
+                    1.875,
+                    2.0,
+                    1.875,
+                    2.0,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.0,
+                    1.875,
+                    2.125,
+                    2.25,
+                    2.125,
+                    2.125,
+                    1.875,
+                    1.75,
+                    2.0,
+                    2.125,
+                    1.875,
+                    1.875,
+                    2.125,
+                    1.875,
+                    2.25,
+                    1.875,
+                    1.875,
+                    1.75,
+                    2.0,
+                    2.0,
+                    2.0,
+                    2.0,
+                    2.0,
+                    1.875,
+                    1.625,
+                    1.875,
+                    2.125,
+                    1.875,
+                    2.375,
+                    2.0,
+                    2.125,
+                    2.375
                   ]
                 }
               }
@@ -2875,7 +3219,7 @@
         "deviceRef": {
           "deviceId": "0e030000-0084-0000-0000-00001d96a23a"
         },
-        "state": 1311978998,
+        "state": 743871870,
         "samples": [
           {
             "heartRate": 82,
@@ -6416,6 +6760,111 @@
             "heartRate": 62,
             "offsetMillis": 51064000,
             "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 66,
+            "offsetMillis": 51363000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 67,
+            "offsetMillis": 51664000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 71,
+            "offsetMillis": 51964000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 73,
+            "offsetMillis": 52265000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 52565000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 75,
+            "offsetMillis": 52865000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 73,
+            "offsetMillis": 53166000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 73,
+            "offsetMillis": 53466000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 77,
+            "offsetMillis": 53767000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 54068000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 54368000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 81,
+            "offsetMillis": 54668000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 79,
+            "offsetMillis": 54968000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 55268000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 75,
+            "offsetMillis": 55569000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 73,
+            "offsetMillis": 55869000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 75,
+            "offsetMillis": 56171000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 79,
+            "offsetMillis": 56471000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 81,
+            "offsetMillis": 56771000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 82,
+            "offsetMillis": 57071000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 57371000,
+            "triggerType": "TRIGGER_TIMED_247"
           }
         ]
       }
@@ -6503,20 +6952,20 @@
   },
   "daily_activity_summary_v3": {
     "start_time": "2026-12-19T00:00",
-    "end_time": "2026-12-19T14:15:30",
-    "active_duration": "PT4H53M30S",
-    "inactive_duration": "PT1H8M30S",
-    "daily_activity": 26.1,
-    "calories": 1842,
-    "active_calories": 656,
-    "steps": 3838,
+    "end_time": "2026-12-19T16:00",
+    "active_duration": "PT6H36M30S",
+    "inactive_duration": "PT1H10M",
+    "daily_activity": 28.2,
+    "calories": 2174,
+    "active_calories": 831,
+    "steps": 4144,
     "inactivity_alert_count": 0,
-    "distance_from_steps": 2248.71,
+    "distance_from_steps": 2433.84,
     "samples": {
       "date": "2026-12-19",
       "steps": {
         "interval_ms": 60000,
-        "total_steps": 3838,
+        "total_steps": 4144,
         "samples": [
           {
             "steps": 0,
@@ -7269,6 +7718,170 @@
           {
             "steps": 0,
             "timestamp": "2026-12-19T14:14"
+          },
+          {
+            "steps": 108,
+            "timestamp": "2026-12-19T14:15"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2026-12-19T14:16"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-19T14:18"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T14:22"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-19T14:23"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-19T14:24"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T14:25"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-19T14:26"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-19T14:27"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T14:28"
+          },
+          {
+            "steps": 12,
+            "timestamp": "2026-12-19T14:29"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2026-12-19T14:30"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T14:31"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-19T14:32"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T14:33"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-19T14:34"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2026-12-19T14:38"
+          },
+          {
+            "steps": 28,
+            "timestamp": "2026-12-19T14:39"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T14:40"
+          },
+          {
+            "steps": 16,
+            "timestamp": "2026-12-19T14:41"
+          },
+          {
+            "steps": 6,
+            "timestamp": "2026-12-19T14:42"
+          },
+          {
+            "steps": 12,
+            "timestamp": "2026-12-19T14:43"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-19T14:44"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T14:45"
+          },
+          {
+            "steps": 14,
+            "timestamp": "2026-12-19T14:46"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-19T14:47"
+          },
+          {
+            "steps": 14,
+            "timestamp": "2026-12-19T14:49"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-19T14:50"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T14:51"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-19T14:52"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T15:12"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-19T15:13"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-19T15:14"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T15:15"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-19T15:16"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T15:21"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-19T15:22"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-19T15:38"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-19T15:39"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2026-12-19T15:57"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-19T15:58"
           }
         ]
       },
@@ -7472,6 +8085,30 @@
           },
           {
             "timestamp": "2026-12-19T14:13",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-19T14:19:30",
+            "zone": "MODERATE"
+          },
+          {
+            "timestamp": "2026-12-19T14:20:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-19T14:21:30",
+            "zone": "MODERATE"
+          },
+          {
+            "timestamp": "2026-12-19T14:22:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-19T15:35",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-19T15:36:30",
             "zone": "LIGHT"
           }
         ]
