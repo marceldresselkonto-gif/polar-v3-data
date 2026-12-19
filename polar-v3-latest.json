@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-17",
-  "fetched_at": "2026-12-18T21:42:47.839905+01:00",
+  "date": "2026-12-18",
+  "fetched_at": "2026-12-19T14:29:58.673619+01:00",
   "data_status": {
     "daily_energy_complete": true,
     "status": "complete",
@@ -8,51 +8,51 @@
     "note": "Vortag für Kalorien-/Aktivitätsauswertung vollständig."
   },
   "daily_activity": {
-    "total_calories_kcal": 1999,
-    "active_calories_kcal": 98,
-    "steps": 382,
-    "activity_goal_pct": 3.28,
-    "active_duration": "PT33M30S",
-    "inactive_duration": "PT35M",
-    "distance_km": 0.19,
+    "total_calories_kcal": 2968,
+    "active_calories_kcal": 972,
+    "steps": 7768,
+    "activity_goal_pct": 53.81,
+    "active_duration": "PT5H41M30S",
+    "inactive_duration": "PT3H49M30S",
+    "distance_km": 4.938,
     "inactivity_alert_count": 0,
     "source": "Polar v3 daily activity summary"
   },
   "continuous_hr": {
-    "samples": 2138,
+    "samples": 2740,
     "min_bpm": 55,
-    "avg_bpm": 73.9,
+    "avg_bpm": 73.6,
     "max_bpm": 96
   },
   "training_sessions": [],
   "training_calories_total_kcal": 0,
   "sleep": {
-    "sleep_start_time": "2026-12-16T21:50:40.118+01:00",
-    "sleep_end_time": "2026-12-17T07:24:40.118+01:00",
+    "sleep_start_time": "2026-12-18T00:37:11.879+01:00",
+    "sleep_end_time": "2026-12-18T08:11:11.879+01:00",
     "sleep_score": 78,
     "sleep_charge": 4,
     "sleep_rating": 0,
-    "continuity": 2.8,
-    "continuity_class": 2,
-    "total_sleep_min": 538.0,
-    "light_sleep_min": 319.5,
-    "deep_sleep_min": 109.5,
-    "rem_sleep_min": 109.0,
-    "interruptions_min": 36.0,
-    "sleep_cycles": 6,
+    "continuity": 3.5,
+    "continuity_class": 3,
+    "total_sleep_min": 423.5,
+    "light_sleep_min": 261.5,
+    "deep_sleep_min": 83.0,
+    "rem_sleep_min": 79.0,
+    "interruptions_min": 30.5,
+    "sleep_cycles": 4,
     "sleep_goal_min": 450.0,
-    "duration_score": 100.0,
-    "solidity_score": 57.6738,
-    "regeneration_score": 85.1269
+    "duration_score": 93.5,
+    "solidity_score": 62.0154,
+    "regeneration_score": 84.3109
   },
   "nightly_recharge": {
-    "nightly_recharge_status": 5,
-    "ans_charge": 1.8,
-    "ans_charge_status": 3,
-    "night_hr_avg_bpm": 76,
+    "nightly_recharge_status": 6,
+    "ans_charge": 9.3,
+    "ans_charge_status": 5,
+    "night_hr_avg_bpm": 69,
     "night_hrv_rmssd_ms": 31,
-    "breathing_rate_avg": 13.7,
-    "beat_to_beat_avg_ms": 789
+    "breathing_rate_avg": 13.8,
+    "beat_to_beat_avg_ms": 867
   },
   "physical_info": {
     "weight_kg": 95,
@@ -68,10 +68,10 @@
     "nightly_recharge_v3": 200
   },
   "closure_gate": {
-    "status": "READY",
-    "ready_for_day_close": true,
-    "reason": "Zwei vollständige, unveränderte Polar-Snapshots mit ausreichendem Zeitabstand bestätigt.",
-    "stable_for_minutes": 143.1,
+    "status": "WAITING_FOR_POLAR_SYNC",
+    "ready_for_day_close": false,
+    "reason": "Vorheriger Snapshot war noch unvollständig; Stabilitätsbestätigung fehlt.",
+    "stable_for_minutes": null,
     "required_stable_minutes": 30
   }
 }
