@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "fetched_at": "2026-12-19T20:55:17.766917+01:00",
+  "fetched_at": "2026-12-20T14:41:00.922089+01:00",
   "activity": {
     "activityDays": [
       {
@@ -21192,6 +21192,18 @@
           {
             "startOffset": 41381315,
             "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 75311315,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 75491315,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 76421315,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
           }
         ]
       }
