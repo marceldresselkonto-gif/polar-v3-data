@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "fetched_at": "2026-12-22T16:14:57.904835+01:00",
+  "fetched_at": "2026-12-22T18:37:45.970887+01:00",
   "activity": {
     "activityDays": [
       {
@@ -5940,6 +5940,66 @@
                     "activityClass": "ACTIVITY_CLASS_LIGHT",
                     "time": "15:45:30",
                     "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_CONTINUOUS_MODERATE",
+                    "time": "16:04:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:05:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:07:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:09:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_CONTINUOUS_MODERATE",
+                    "time": "16:15:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:17:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:32:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:33:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:56:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:59:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "17:00:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "17:04:00",
+                    "factor": 1.0
                   }
                 ],
                 "inactivityInfos": [],
@@ -6910,7 +6970,67 @@
                     0,
                     0,
                     0,
-                    6
+                    6,
+                    0,
+                    10,
+                    14,
+                    36,
+                    12,
+                    44,
+                    14,
+                    2,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
                   ]
                 },
                 "metSamples": {
@@ -8844,7 +8964,128 @@
                     1.0,
                     1.0,
                     1.0,
-                    1.875
+                    1.875,
+                    3.5,
+                    1.75,
+                    1.25,
+                    2.875,
+                    3.375,
+                    3.5,
+                    2.375,
+                    3.5,
+                    3.375,
+                    3.0,
+                    3.0,
+                    3.5,
+                    5.0,
+                    3.0,
+                    2.375,
+                    2.125,
+                    2.125,
+                    2.375,
+                    2.125,
+                    2.0,
+                    1.75,
+                    1.25,
+                    2.0,
+                    1.75,
+                    2.125,
+                    1.875,
+                    1.75,
+                    1.625,
+                    1.875,
+                    1.625,
+                    1.625,
+                    2.0,
+                    2.125,
+                    2.25,
+                    2.0,
+                    1.875,
+                    2.25,
+                    2.125,
+                    1.75,
+                    2.125,
+                    2.25,
+                    2.25,
+                    1.875,
+                    1.5,
+                    1.625,
+                    1.75,
+                    1.375,
+                    1.75,
+                    1.875,
+                    1.875,
+                    1.75,
+                    2.0,
+                    2.0,
+                    2.0,
+                    2.125,
+                    2.375,
+                    2.25,
+                    2.125,
+                    1.0,
+                    1.875,
+                    2.25,
+                    2.0,
+                    2.25,
+                    2.125,
+                    2.0,
+                    2.0,
+                    1.75,
+                    1.875,
+                    1.875,
+                    2.0,
+                    2.125,
+                    2.0,
+                    2.125,
+                    1.875,
+                    1.75,
+                    2.125,
+                    2.0,
+                    1.875,
+                    2.0,
+                    2.0,
+                    2.0,
+                    1.75,
+                    1.75,
+                    1.875,
+                    1.75,
+                    1.75,
+                    2.125,
+                    2.0,
+                    1.75,
+                    1.875,
+                    1.75,
+                    2.0,
+                    1.75,
+                    1.75,
+                    1.625,
+                    1.5,
+                    1.5,
+                    1.875,
+                    1.625,
+                    2.0,
+                    1.625,
+                    1.625,
+                    1.625,
+                    1.75,
+                    1.625,
+                    1.75,
+                    1.75,
+                    1.75,
+                    1.75,
+                    2.0,
+                    1.75,
+                    1.625,
+                    1.5,
+                    1.25,
+                    1.625,
+                    1.625,
+                    1.75,
+                    1.75,
+                    1.625,
+                    1.75,
+                    1.625
                   ]
                 }
               }
@@ -25610,7 +25851,7 @@
         "deviceRef": {
           "deviceId": "0e030000-0084-0000-0000-00001d96a23a"
         },
-        "state": 1183346624,
+        "state": 1266944010,
         "samples": [
           {
             "heartRate": 78,
@@ -41621,6 +41862,66 @@
             "heartRate": 72,
             "offsetMillis": 57598000,
             "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 75,
+            "offsetMillis": 57899000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 71,
+            "offsetMillis": 58199000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 71,
+            "offsetMillis": 58499000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 72,
+            "offsetMillis": 58799000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 73,
+            "offsetMillis": 59099000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 74,
+            "offsetMillis": 59399000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 74,
+            "offsetMillis": 59699000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 75,
+            "offsetMillis": 59999000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 73,
+            "offsetMillis": 60300000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 72,
+            "offsetMillis": 60600000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 77,
+            "offsetMillis": 60901000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 75,
+            "offsetMillis": 61201000,
+            "triggerType": "TRIGGER_TIMED_247"
           }
         ]
       }
@@ -42611,6 +42912,14 @@
           },
           {
             "startOffset": 52064835,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 57644835,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 57794835,
             "newState": "SLEEP_WAKE_STATE_WAKE"
           }
         ]
