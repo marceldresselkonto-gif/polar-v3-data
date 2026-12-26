@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-26",
+  "fetched_at": "2026-12-26T15:24:34.818751+01:00",
+  "data_status": {
+    "daily_energy_complete": false,
+    "status": "provisional",
+    "missing_required_fields": [],
+    "note": "Laufender Tag: vorlaeufiger Stand; beim Tagesabschluss erneut abgleichen."
+  },
+  "daily_activity": {
+    "total_calories_kcal": 2417,
+    "active_calories_kcal": 1192,
+    "steps": 6630,
+    "activity_goal_pct": 101.64,
+    "active_duration": "PT4H39M30S",
+    "inactive_duration": "PT1H30M",
+    "distance_km": 4.164,
+    "inactivity_alert_count": 0,
+    "source": "Polar v3 daily activity summary"
+  },
+  "continuous_hr": {
+    "samples": 2622,
+    "min_bpm": 62,
+    "avg_bpm": 79.3,
+    "max_bpm": 122
+  },
+  "training_sessions": [
+    {
+      "id": "0e334d45-a593-6aa0-a8a5-157e3cc0190e",
+      "name": "",
+      "start_time": "2026-12-26T13:17:26",
+      "stop_time": "2026-12-26T14:29:15",
+      "duration_min": 71.7,
+      "calories_kcal": 657,
+      "hr_avg_bpm": 114,
+      "hr_max_bpm": 141,
+      "training_load": null,
+      "training_benefit": "TRAINING_BENEFIT_BASIC_TRAINING_LONG",
+      "feeling": null,
+      "product": "Polar Vantage V3",
+      "strength_training_results": []
+    }
+  ],
+  "training_calories_total_kcal": 657,
+  "sleep": {
+    "sleep_start_time": "2026-12-25T23:27:10.704+01:00",
+    "sleep_end_time": "2026-12-26T08:38:40.704+01:00",
+    "sleep_score": 71,
+    "sleep_charge": 2,
+    "sleep_rating": 0,
+    "continuity": 2.3,
+    "continuity_class": 2,
+    "total_sleep_min": 500.0,
+    "light_sleep_min": 238.0,
+    "deep_sleep_min": 122.5,
+    "rem_sleep_min": 139.5,
+    "interruptions_min": 51.5,
+    "sleep_cycles": 5,
+    "sleep_goal_min": 450.0,
+    "duration_score": 100.0,
+    "solidity_score": 39.0263,
+    "regeneration_score": 87.3527
+  },
+  "nightly_recharge": {
+    "nightly_recharge_status": 4,
+    "ans_charge": 5.7,
+    "ans_charge_status": 4,
+    "night_hr_avg_bpm": 71,
+    "night_hrv_rmssd_ms": 33,
+    "breathing_rate_avg": 14.4,
+    "beat_to_beat_avg_ms": 842
+  },
+  "physical_info": {
+    "weight_kg": 95,
+    "height_cm": 186,
+    "max_hr_bpm": null,
+    "resting_hr_bpm": null,
+    "vo2max": null,
+    "training_background": "TRAINING_BACKGROUND_FREQUENT"
+  },
+  "source_status": {
+    "daily_activity_v3": 200,
+    "sleep_v3": 200,
+    "nightly_recharge_v3": 200
+  },
+  "closure_gate": {
+    "status": "DAY_IN_PROGRESS",
+    "ready_for_day_close": false,
+    "reason": "Der laufende Kalendertag ist noch nicht abgeschlossen.",
+    "stable_for_minutes": null,
+    "required_stable_minutes": 30
+  }
+}
