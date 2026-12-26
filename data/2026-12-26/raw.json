@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "fetched_at": "2026-12-26T15:24:34.818751+01:00",
+  "fetched_at": "2026-12-26T17:33:02.730258+01:00",
   "activity": {
     "activityDays": [
       {
@@ -353,6 +353,96 @@
                     "activityClass": "ACTIVITY_CLASS_CONTINUOUS_VIGOROUS",
                     "time": "14:30:30",
                     "factor": 1.4
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_CONTINUOUS_MODERATE",
+                    "time": "14:36:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "14:44:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "15:31:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "15:32:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "15:33:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "15:40:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "15:42:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "15:55:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:02:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SLEEP",
+                    "time": "16:04:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_NON_WEAR",
+                    "time": "16:09:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SLEEP",
+                    "time": "16:45:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:53:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SLEEP",
+                    "time": "16:58:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:59:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SLEEP",
+                    "time": "17:01:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "17:03:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "17:10:00",
+                    "factor": 1.0
                   }
                 ],
                 "inactivityInfos": [],
@@ -1235,7 +1325,162 @@
                     44,
                     44,
                     44,
-                    22
+                    22,
+                    4,
+                    6,
+                    12,
+                    8,
+                    0,
+                    0,
+                    2,
+                    0,
+                    4,
+                    14,
+                    16,
+                    28,
+                    20,
+                    2,
+                    12,
+                    6,
+                    16,
+                    4,
+                    10,
+                    0,
+                    0,
+                    8,
+                    6,
+                    8,
+                    10,
+                    10,
+                    0,
+                    0,
+                    14,
+                    14,
+                    6,
+                    6,
+                    16,
+                    14,
+                    12,
+                    14,
+                    10,
+                    10,
+                    20,
+                    14,
+                    2,
+                    6,
+                    0,
+                    8,
+                    12,
+                    10,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    10,
+                    8,
+                    8,
+                    20,
+                    4,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    20,
+                    14,
+                    16,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    10,
+                    20,
+                    68,
+                    14,
+                    36,
+                    68,
+                    100
                   ]
                 },
                 "metSamples": {
@@ -2993,6 +3238,317 @@
                     3.875,
                     4.25,
                     4.25,
+                    3.625,
+                    2.75,
+                    2.25,
+                    2.25,
+                    2.375,
+                    2.625,
+                    2.625,
+                    2.375,
+                    2.625,
+                    2.375,
+                    1.625,
+                    1.25,
+                    2.125,
+                    2.125,
+                    2.0,
+                    2.625,
+                    2.125,
+                    2.0,
+                    2.25,
+                    2.75,
+                    2.625,
+                    3.125,
+                    2.375,
+                    3.0,
+                    3.125,
+                    3.0,
+                    2.5,
+                    2.625,
+                    2.125,
+                    2.5,
+                    2.375,
+                    2.375,
+                    2.125,
+                    2.5,
+                    2.5,
+                    3.0,
+                    2.0,
+                    2.25,
+                    1.875,
+                    2.125,
+                    1.375,
+                    1.625,
+                    1.625,
+                    1.625,
+                    2.375,
+                    2.0,
+                    2.125,
+                    2.875,
+                    2.625,
+                    2.5,
+                    2.75,
+                    2.125,
+                    2.625,
+                    1.25,
+                    2.125,
+                    1.375,
+                    1.625,
+                    2.5,
+                    2.625,
+                    2.375,
+                    2.875,
+                    3.125,
+                    2.125,
+                    2.25,
+                    2.125,
+                    2.125,
+                    2.625,
+                    2.625,
+                    2.5,
+                    2.625,
+                    2.875,
+                    2.5,
+                    3.0,
+                    2.25,
+                    2.5,
+                    2.875,
+                    2.625,
+                    2.75,
+                    2.625,
+                    3.125,
+                    3.125,
+                    1.625,
+                    2.0,
+                    1.875,
+                    2.375,
+                    1.75,
+                    2.0,
+                    2.25,
+                    1.875,
+                    2.25,
+                    2.0,
+                    2.5,
+                    2.125,
+                    1.875,
+                    1.875,
+                    1.75,
+                    1.625,
+                    1.5,
+                    1.625,
+                    1.375,
+                    1.625,
+                    1.625,
+                    2.0,
+                    1.75,
+                    1.625,
+                    1.625,
+                    1.125,
+                    1.875,
+                    1.625,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.25,
+                    2.375,
+                    1.375,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.25,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.125,
+                    1.625,
+                    1.75,
+                    1.75,
+                    1.375,
+                    1.0,
+                    1.125,
+                    1.5,
+                    2.0,
+                    2.0,
+                    2.125,
+                    2.75,
+                    2.25,
+                    2.75,
+                    1.75,
+                    2.75,
+                    2.75,
+                    2.75,
+                    1.875,
+                    2.75,
+                    2.75,
+                    1.25,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    0.875,
+                    2.625,
+                    3.375,
+                    2.75,
+                    2.5,
+                    2.75,
+                    2.5,
+                    2.375,
+                    1.375,
+                    1.375,
+                    1.25,
+                    1.375,
+                    1.625,
+                    1.375,
+                    1.25,
+                    1.0,
+                    1.0,
+                    0.875,
+                    1.125,
+                    0.875,
+                    0.875,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.375,
+                    1.125,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.125,
+                    1.0,
+                    1.0,
+                    2.0,
+                    2.375,
+                    2.125,
+                    3.0,
+                    2.875,
+                    3.125,
+                    3.375,
+                    2.625,
+                    3.25,
+                    3.5,
+                    3.625,
+                    3.375,
+                    3.875,
+                    3.25,
                     3.625
                   ]
                 }
@@ -3010,7 +3566,7 @@
         "deviceRef": {
           "deviceId": "0e030000-0084-0000-0000-00001d96a23a"
         },
-        "state": 547029105,
+        "state": 544506567,
         "samples": [
           {
             "heartRate": 72,
@@ -16121,6 +16677,416 @@
             "heartRate": 101,
             "offsetMillis": 52553000,
             "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52554000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52555000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52556000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52557000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52558000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52559000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52560000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52561000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52562000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52563000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52564000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52566000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52567000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52568000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52569000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52570000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52571000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52572000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52573000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52574000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52575000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52576000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52577000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52578000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 101,
+            "offsetMillis": 52579000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52580000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52581000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52582000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52583000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52584000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52585000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52586000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52587000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52588000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52589000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52590000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52591000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52592000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52593000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52594000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52595000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52596000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52597000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52598000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52599000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52600000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52601000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52602000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52603000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52604000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52605000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52606000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52607000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52608000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52609000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52610000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52611000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52612000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52613000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52614000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 100,
+            "offsetMillis": 52615000,
+            "triggerType": "TRIGGER_HIGH_247"
+          },
+          {
+            "heartRate": 92,
+            "offsetMillis": 52916000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 89,
+            "offsetMillis": 53217000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 85,
+            "offsetMillis": 53517000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 81,
+            "offsetMillis": 53817000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 83,
+            "offsetMillis": 54117000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 89,
+            "offsetMillis": 54417000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 85,
+            "offsetMillis": 54718000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 81,
+            "offsetMillis": 55018000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 75,
+            "offsetMillis": 55319000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 55619000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 93,
+            "offsetMillis": 55920000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 90,
+            "offsetMillis": 56221000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 88,
+            "offsetMillis": 56520000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 90,
+            "offsetMillis": 56821000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 85,
+            "offsetMillis": 57121000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 60,
+            "offsetMillis": 57477000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 60,
+            "offsetMillis": 60058000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 68,
+            "offsetMillis": 60728000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 89,
+            "offsetMillis": 61028000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 89,
+            "offsetMillis": 61329000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 85,
+            "offsetMillis": 61628000,
+            "triggerType": "TRIGGER_TIMED_247"
           }
         ]
       }
@@ -16644,6 +17610,26 @@
           {
             "startOffset": 45553080,
             "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 55753080,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 56053080,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 56113080,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 56713080,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 57343080,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
           }
         ]
       }
@@ -16677,20 +17663,20 @@
   },
   "daily_activity_summary_v3": {
     "start_time": "2026-12-26T00:00",
-    "end_time": "2026-12-26T14:36",
-    "active_duration": "PT4H39M30S",
-    "inactive_duration": "PT1H30M",
-    "daily_activity": 101.64,
-    "calories": 2417,
-    "active_calories": 1192,
-    "steps": 6630,
+    "end_time": "2026-12-26T17:11:30",
+    "active_duration": "PT5H50M30S",
+    "inactive_duration": "PT2H2M",
+    "daily_activity": 107.07,
+    "calories": 2794,
+    "active_calories": 1346,
+    "steps": 7444,
     "inactivity_alert_count": 0,
-    "distance_from_steps": 4163.96,
+    "distance_from_steps": 4589.47,
     "samples": {
       "date": "2026-12-26",
       "steps": {
         "interval_ms": 60000,
-        "total_steps": 6630,
+        "total_steps": 7444,
         "samples": [
           {
             "steps": 0,
@@ -17591,6 +18577,238 @@
           {
             "steps": 22,
             "timestamp": "2026-12-26T14:35"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2026-12-26T14:36"
+          },
+          {
+            "steps": 6,
+            "timestamp": "2026-12-26T14:37"
+          },
+          {
+            "steps": 12,
+            "timestamp": "2026-12-26T14:38"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-26T14:39"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-26T14:40"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-26T14:42"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-26T14:43"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2026-12-26T14:44"
+          },
+          {
+            "steps": 14,
+            "timestamp": "2026-12-26T14:45"
+          },
+          {
+            "steps": 16,
+            "timestamp": "2026-12-26T14:46"
+          },
+          {
+            "steps": 28,
+            "timestamp": "2026-12-26T14:47"
+          },
+          {
+            "steps": 20,
+            "timestamp": "2026-12-26T14:48"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-26T14:49"
+          },
+          {
+            "steps": 12,
+            "timestamp": "2026-12-26T14:50"
+          },
+          {
+            "steps": 6,
+            "timestamp": "2026-12-26T14:51"
+          },
+          {
+            "steps": 16,
+            "timestamp": "2026-12-26T14:52"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2026-12-26T14:53"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-26T14:54"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-26T14:55"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-26T14:57"
+          },
+          {
+            "steps": 6,
+            "timestamp": "2026-12-26T14:58"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-26T14:59"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-26T15:00"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-26T15:02"
+          },
+          {
+            "steps": 14,
+            "timestamp": "2026-12-26T15:04"
+          },
+          {
+            "steps": 6,
+            "timestamp": "2026-12-26T15:06"
+          },
+          {
+            "steps": 16,
+            "timestamp": "2026-12-26T15:08"
+          },
+          {
+            "steps": 14,
+            "timestamp": "2026-12-26T15:09"
+          },
+          {
+            "steps": 12,
+            "timestamp": "2026-12-26T15:10"
+          },
+          {
+            "steps": 14,
+            "timestamp": "2026-12-26T15:11"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-26T15:12"
+          },
+          {
+            "steps": 20,
+            "timestamp": "2026-12-26T15:14"
+          },
+          {
+            "steps": 14,
+            "timestamp": "2026-12-26T15:15"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-26T15:16"
+          },
+          {
+            "steps": 6,
+            "timestamp": "2026-12-26T15:17"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-26T15:18"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-26T15:19"
+          },
+          {
+            "steps": 12,
+            "timestamp": "2026-12-26T15:20"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-26T15:21"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-26T15:22"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-26T15:49"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-26T15:50"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-26T15:51"
+          },
+          {
+            "steps": 20,
+            "timestamp": "2026-12-26T15:53"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2026-12-26T15:54"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-26T15:55"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-26T15:56"
+          },
+          {
+            "steps": 20,
+            "timestamp": "2026-12-26T16:48"
+          },
+          {
+            "steps": 14,
+            "timestamp": "2026-12-26T16:49"
+          },
+          {
+            "steps": 16,
+            "timestamp": "2026-12-26T16:50"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-26T16:51"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-26T17:04"
+          },
+          {
+            "steps": 20,
+            "timestamp": "2026-12-26T17:05"
+          },
+          {
+            "steps": 68,
+            "timestamp": "2026-12-26T17:06"
+          },
+          {
+            "steps": 14,
+            "timestamp": "2026-12-26T17:07"
+          },
+          {
+            "steps": 36,
+            "timestamp": "2026-12-26T17:08"
+          },
+          {
+            "steps": 68,
+            "timestamp": "2026-12-26T17:09"
+          },
+          {
+            "steps": 100,
+            "timestamp": "2026-12-26T17:10"
           }
         ]
       },
@@ -17847,6 +19065,78 @@
           {
             "timestamp": "2026-12-26T14:30:30",
             "zone": "VIGOROUS"
+          },
+          {
+            "timestamp": "2026-12-26T14:36:30",
+            "zone": "MODERATE"
+          },
+          {
+            "timestamp": "2026-12-26T14:44",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-26T15:31",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-26T15:32",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-26T15:33:30",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-26T15:40:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-26T15:42",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-26T15:55:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-26T16:02:30",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-26T16:04",
+            "zone": "SLEEP"
+          },
+          {
+            "timestamp": "2026-12-26T16:09",
+            "zone": "NON_WEAR"
+          },
+          {
+            "timestamp": "2026-12-26T16:45:30",
+            "zone": "SLEEP"
+          },
+          {
+            "timestamp": "2026-12-26T16:53:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-26T16:58",
+            "zone": "SLEEP"
+          },
+          {
+            "timestamp": "2026-12-26T16:59",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-26T17:01",
+            "zone": "SLEEP"
+          },
+          {
+            "timestamp": "2026-12-26T17:03",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-26T17:10",
+            "zone": "LIGHT"
           }
         ]
       },
