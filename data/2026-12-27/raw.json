@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "fetched_at": "2026-12-27T15:45:08.745521+01:00",
+  "fetched_at": "2026-12-27T18:02:05.739872+01:00",
   "activity": {
     "activityDays": [
       {
@@ -447,6 +447,111 @@
                   {
                     "activityClass": "ACTIVITY_CLASS_SEDENTARY",
                     "time": "15:06:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "15:42:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "15:43:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "15:45:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "15:50:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "15:51:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "15:53:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "15:54:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "15:56:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:00:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:02:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:12:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:14:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:28:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:29:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:31:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:40:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:46:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:50:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:56:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "16:57:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "16:58:30",
                     "factor": 1.0
                   }
                 ],
@@ -1373,7 +1478,109 @@
                     0,
                     0,
                     0,
-                    0
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    16,
+                    2,
+                    10,
+                    6,
+                    0,
+                    8,
+                    8,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    10,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    8,
+                    2,
+                    0,
+                    6,
+                    10,
+                    22,
+                    28,
+                    0,
+                    6,
+                    0,
+                    14,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    12,
+                    14,
+                    6,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    20,
+                    22,
+                    2,
+                    20,
+                    16,
+                    28,
+                    92,
+                    20
                   ]
                 },
                 "metSamples": {
@@ -3218,7 +3425,209 @@
                     1.75,
                     1.75,
                     1.0,
-                    1.0
+                    1.0,
+                    1.0,
+                    1.25,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.625,
+                    1.0,
+                    1.0,
+                    1.125,
+                    1.0,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.5,
+                    1.25,
+                    1.125,
+                    1.5,
+                    1.5,
+                    1.625,
+                    1.0,
+                    1.25,
+                    1.5,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.375,
+                    1.0,
+                    1.75,
+                    1.875,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.0,
+                    2.0,
+                    2.25,
+                    2.5,
+                    1.75,
+                    1.875,
+                    2.375,
+                    2.5,
+                    2.375,
+                    1.75,
+                    1.125,
+                    1.375,
+                    2.125,
+                    2.375,
+                    2.875,
+                    2.0,
+                    1.375,
+                    1.0,
+                    2.0,
+                    2.625,
+                    2.625,
+                    1.25,
+                    1.25,
+                    1.0,
+                    1.625,
+                    1.5,
+                    2.0,
+                    1.25,
+                    1.0,
+                    1.25,
+                    1.0,
+                    1.5,
+                    2.5,
+                    1.125,
+                    1.375,
+                    1.25,
+                    1.0,
+                    1.0,
+                    1.75,
+                    1.0,
+                    1.125,
+                    1.125,
+                    1.625,
+                    1.5,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.125,
+                    1.0,
+                    1.0,
+                    1.25,
+                    1.0,
+                    1.125,
+                    1.25,
+                    1.875,
+                    2.625,
+                    2.375,
+                    1.5,
+                    1.0,
+                    1.0,
+                    1.0,
+                    1.375,
+                    1.375,
+                    1.5,
+                    1.25,
+                    1.125,
+                    1.0,
+                    1.25,
+                    1.5,
+                    1.25,
+                    1.875,
+                    1.375,
+                    1.25,
+                    1.25,
+                    1.25,
+                    1.0,
+                    1.0,
+                    1.5,
+                    1.375,
+                    1.375,
+                    1.375,
+                    1.375,
+                    2.125,
+                    1.125,
+                    1.5,
+                    2.0,
+                    2.0,
+                    1.375,
+                    1.5,
+                    1.125,
+                    1.375,
+                    2.0,
+                    1.625,
+                    1.75,
+                    2.125,
+                    2.0,
+                    2.25,
+                    3.0,
+                    2.625,
+                    2.375,
+                    1.875,
+                    2.125,
+                    1.875,
+                    1.5,
+                    2.875,
+                    2.625,
+                    3.0,
+                    2.125,
+                    1.375,
+                    1.0,
+                    1.25,
+                    1.25,
+                    1.25,
+                    1.25,
+                    1.375,
+                    1.25,
+                    1.375,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.125,
+                    1.0,
+                    1.75,
+                    2.875,
+                    2.25,
+                    2.75,
+                    1.875,
+                    2.375,
+                    2.375,
+                    1.0,
+                    1.125,
+                    1.0,
+                    1.875,
+                    1.625,
+                    1.125,
+                    1.375,
+                    1.5,
+                    1.5,
+                    1.0,
+                    1.5,
+                    1.375,
+                    1.75,
+                    2.125,
+                    1.0,
+                    1.25,
+                    1.5,
+                    1.375,
+                    2.875,
+                    3.0,
+                    2.75,
+                    3.375,
+                    2.125,
+                    2.0,
+                    3.0,
+                    2.375,
+                    2.625,
+                    3.0,
+                    3.375,
+                    3.375,
+                    3.75,
+                    4.0,
+                    3.75
                   ]
                 }
               }
@@ -3235,7 +3644,7 @@
         "deviceRef": {
           "deviceId": "0e030000-0084-0000-0000-00001d96a23a"
         },
-        "state": 1642669275,
+        "state": 522847816,
         "samples": [
           {
             "heartRate": 83,
@@ -7551,6 +7960,111 @@
             "heartRate": 80,
             "offsetMillis": 54868000,
             "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 88,
+            "offsetMillis": 55167000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 81,
+            "offsetMillis": 55468000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 55768000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 82,
+            "offsetMillis": 56068000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 82,
+            "offsetMillis": 56368000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 79,
+            "offsetMillis": 56668000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 56968000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 57268000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 79,
+            "offsetMillis": 57569000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 82,
+            "offsetMillis": 57869000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 58169000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 58469000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 82,
+            "offsetMillis": 58770000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 87,
+            "offsetMillis": 59070000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 78,
+            "offsetMillis": 59369000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 77,
+            "offsetMillis": 59669000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 79,
+            "offsetMillis": 59970000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 74,
+            "offsetMillis": 60269000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 78,
+            "offsetMillis": 60570000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 60871000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 75,
+            "offsetMillis": 61171000,
+            "triggerType": "TRIGGER_TIMED_247"
           }
         ]
       }
@@ -7914,6 +8428,62 @@
           {
             "startOffset": 53115393,
             "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 54735393,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 54825393,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 55185393,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 55305393,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 55515393,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 55605393,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 55665393,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 55725393,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 55995393,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 56085393,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 56265393,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 56325393,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
+          },
+          {
+            "startOffset": 57675393,
+            "newState": "SLEEP_WAKE_STATE_SLEEP"
+          },
+          {
+            "startOffset": 57825393,
+            "newState": "SLEEP_WAKE_STATE_WAKE"
           }
         ]
       }
@@ -7947,20 +8517,20 @@
   },
   "daily_activity_summary_v3": {
     "start_time": "2026-12-27T00:00",
-    "end_time": "2026-12-27T15:19:30",
-    "active_duration": "PT4H40M",
-    "inactive_duration": "PT2H20M",
-    "daily_activity": 94.11,
-    "calories": 2441,
-    "active_calories": 1155,
-    "steps": 4614,
+    "end_time": "2026-12-27T17:00:30",
+    "active_duration": "PT5H9M30S",
+    "inactive_duration": "PT3H31M30S",
+    "daily_activity": 96.67,
+    "calories": 2683,
+    "active_calories": 1247,
+    "steps": 5024,
     "inactivity_alert_count": 0,
-    "distance_from_steps": 2707.72,
+    "distance_from_steps": 2919.92,
     "samples": {
       "date": "2026-12-27",
       "steps": {
         "interval_ms": 60000,
-        "total_steps": 4614,
+        "total_steps": 5024,
         "samples": [
           {
             "steps": 0,
@@ -8909,6 +9479,146 @@
           {
             "steps": 0,
             "timestamp": "2026-12-27T15:00"
+          },
+          {
+            "steps": 16,
+            "timestamp": "2026-12-27T15:40"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-27T15:41"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-27T15:42"
+          },
+          {
+            "steps": 6,
+            "timestamp": "2026-12-27T15:43"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-27T15:44"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-27T15:45"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-27T15:47"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-27T16:07"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-27T16:08"
+          },
+          {
+            "steps": 8,
+            "timestamp": "2026-12-27T16:22"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-27T16:23"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-27T16:24"
+          },
+          {
+            "steps": 6,
+            "timestamp": "2026-12-27T16:25"
+          },
+          {
+            "steps": 10,
+            "timestamp": "2026-12-27T16:26"
+          },
+          {
+            "steps": 22,
+            "timestamp": "2026-12-27T16:27"
+          },
+          {
+            "steps": 28,
+            "timestamp": "2026-12-27T16:28"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-27T16:29"
+          },
+          {
+            "steps": 6,
+            "timestamp": "2026-12-27T16:30"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-27T16:31"
+          },
+          {
+            "steps": 14,
+            "timestamp": "2026-12-27T16:32"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-27T16:33"
+          },
+          {
+            "steps": 12,
+            "timestamp": "2026-12-27T16:41"
+          },
+          {
+            "steps": 14,
+            "timestamp": "2026-12-27T16:42"
+          },
+          {
+            "steps": 6,
+            "timestamp": "2026-12-27T16:43"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-27T16:44"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-27T16:50"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2026-12-27T16:51"
+          },
+          {
+            "steps": 20,
+            "timestamp": "2026-12-27T16:53"
+          },
+          {
+            "steps": 22,
+            "timestamp": "2026-12-27T16:54"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2026-12-27T16:55"
+          },
+          {
+            "steps": 20,
+            "timestamp": "2026-12-27T16:56"
+          },
+          {
+            "steps": 16,
+            "timestamp": "2026-12-27T16:57"
+          },
+          {
+            "steps": 28,
+            "timestamp": "2026-12-27T16:58"
+          },
+          {
+            "steps": 92,
+            "timestamp": "2026-12-27T16:59"
+          },
+          {
+            "steps": 20,
+            "timestamp": "2026-12-27T17:00"
           }
         ]
       },
@@ -9241,6 +9951,90 @@
           {
             "timestamp": "2026-12-27T15:06",
             "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-27T15:42:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-27T15:43:30",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-27T15:45:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-27T15:50",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-27T15:51",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-27T15:53",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-27T15:54",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-27T15:56",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-27T16:00:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-27T16:02",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-27T16:12:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-27T16:14:30",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-27T16:28",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-27T16:29",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-27T16:31",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-27T16:40",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-27T16:46:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-27T16:50",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-27T16:56",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2026-12-27T16:57",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2026-12-27T16:58:30",
+            "zone": "LIGHT"
           }
         ]
       },
