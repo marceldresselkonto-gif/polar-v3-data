@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "fetched_at": "2027-01-01T19:22:49.126908+01:00",
+  "fetched_at": "2027-01-01T21:58:50.345836+01:00",
   "activity": {
     "activityDays": [
       {
@@ -5613,6 +5613,36 @@
                     "activityClass": "ACTIVITY_CLASS_LIGHT",
                     "time": "18:46:30",
                     "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "19:37:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "19:38:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "19:46:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "19:48:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "19:49:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "19:52:30",
+                    "factor": 1.0
                   }
                 ],
                 "inactivityInfos": [],
@@ -6768,6 +6798,66 @@
                     0,
                     0,
                     2,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    4,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    4,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    4,
+                    0,
+                    0,
+                    4,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
                     0
                   ]
                 },
@@ -9070,7 +9160,128 @@
                     2.0,
                     2.0,
                     2.125,
-                    2.125
+                    2.125,
+                    2.125,
+                    2.0,
+                    2.0,
+                    2.125,
+                    2.0,
+                    1.75,
+                    1.625,
+                    1.75,
+                    1.625,
+                    1.75,
+                    2.125,
+                    2.125,
+                    2.375,
+                    2.0,
+                    2.25,
+                    2.25,
+                    2.0,
+                    2.125,
+                    1.75,
+                    1.875,
+                    2.125,
+                    2.375,
+                    2.0,
+                    2.0,
+                    2.0,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.125,
+                    1.875,
+                    2.125,
+                    2.0,
+                    2.25,
+                    1.75,
+                    1.75,
+                    1.75,
+                    1.625,
+                    1.625,
+                    1.75,
+                    1.875,
+                    1.875,
+                    1.75,
+                    2.0,
+                    1.875,
+                    2.25,
+                    2.0,
+                    1.75,
+                    1.625,
+                    1.625,
+                    1.75,
+                    2.125,
+                    2.125,
+                    2.0,
+                    2.125,
+                    2.0,
+                    2.0,
+                    1.5,
+                    1.75,
+                    2.125,
+                    2.25,
+                    2.125,
+                    1.875,
+                    1.875,
+                    2.0,
+                    1.75,
+                    1.625,
+                    1.75,
+                    1.75,
+                    1.75,
+                    2.0,
+                    1.75,
+                    1.625,
+                    1.625,
+                    1.875,
+                    1.625,
+                    1.75,
+                    1.75,
+                    1.75,
+                    2.0,
+                    1.75,
+                    1.875,
+                    2.0,
+                    2.125,
+                    1.875,
+                    2.0,
+                    2.0,
+                    2.0,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.25,
+                    1.875,
+                    1.875,
+                    1.875,
+                    1.625,
+                    1.75,
+                    1.5,
+                    1.625,
+                    2.0,
+                    2.0,
+                    1.875,
+                    2.0,
+                    2.0,
+                    2.375,
+                    1.875,
+                    2.0,
+                    2.125,
+                    2.0,
+                    2.0,
+                    2.125,
+                    2.375,
+                    2.5,
+                    2.375,
+                    2.25,
+                    2.25,
+                    2.5,
+                    2.0,
+                    2.0,
+                    2.0,
+                    1.875
                   ]
                 }
               }
@@ -18676,7 +18887,7 @@
         "deviceRef": {
           "deviceId": "0e030000-0084-0000-0000-00001d96a23a"
         },
-        "state": 1531445219,
+        "state": 1353581362,
         "samples": [
           {
             "heartRate": 76,
@@ -45186,6 +45397,66 @@
           {
             "heartRate": 75,
             "offsetMillis": 68779000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 77,
+            "offsetMillis": 69080000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 83,
+            "offsetMillis": 69381000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 69681000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 69981000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 71,
+            "offsetMillis": 70281000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 78,
+            "offsetMillis": 70581000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 77,
+            "offsetMillis": 70881000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 73,
+            "offsetMillis": 71181000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 75,
+            "offsetMillis": 71481000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 84,
+            "offsetMillis": 71782000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 84,
+            "offsetMillis": 72083000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 85,
+            "offsetMillis": 72383000,
             "triggerType": "TRIGGER_TIMED_247"
           }
         ]

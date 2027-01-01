@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "fetched_at": "2027-01-01T19:22:50.513173+01:00",
+  "fetched_at": "2027-01-01T21:58:51.430883+01:00",
   "activity": {
     "activityDays": [
       {
@@ -552,6 +552,36 @@
                   {
                     "activityClass": "ACTIVITY_CLASS_LIGHT",
                     "time": "18:46:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "19:37:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "19:38:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "19:46:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "19:48:00",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_SEDENTARY",
+                    "time": "19:49:30",
+                    "factor": 1.0
+                  },
+                  {
+                    "activityClass": "ACTIVITY_CLASS_LIGHT",
+                    "time": "19:52:30",
                     "factor": 1.0
                   }
                 ],
@@ -1708,6 +1738,66 @@
                     0,
                     0,
                     2,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    4,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    4,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    4,
+                    0,
+                    0,
+                    4,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    2,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
                     0
                   ]
                 },
@@ -4010,7 +4100,128 @@
                     2.0,
                     2.0,
                     2.125,
-                    2.125
+                    2.125,
+                    2.125,
+                    2.0,
+                    2.0,
+                    2.125,
+                    2.0,
+                    1.75,
+                    1.625,
+                    1.75,
+                    1.625,
+                    1.75,
+                    2.125,
+                    2.125,
+                    2.375,
+                    2.0,
+                    2.25,
+                    2.25,
+                    2.0,
+                    2.125,
+                    1.75,
+                    1.875,
+                    2.125,
+                    2.375,
+                    2.0,
+                    2.0,
+                    2.0,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.125,
+                    1.875,
+                    2.125,
+                    2.0,
+                    2.25,
+                    1.75,
+                    1.75,
+                    1.75,
+                    1.625,
+                    1.625,
+                    1.75,
+                    1.875,
+                    1.875,
+                    1.75,
+                    2.0,
+                    1.875,
+                    2.25,
+                    2.0,
+                    1.75,
+                    1.625,
+                    1.625,
+                    1.75,
+                    2.125,
+                    2.125,
+                    2.0,
+                    2.125,
+                    2.0,
+                    2.0,
+                    1.5,
+                    1.75,
+                    2.125,
+                    2.25,
+                    2.125,
+                    1.875,
+                    1.875,
+                    2.0,
+                    1.75,
+                    1.625,
+                    1.75,
+                    1.75,
+                    1.75,
+                    2.0,
+                    1.75,
+                    1.625,
+                    1.625,
+                    1.875,
+                    1.625,
+                    1.75,
+                    1.75,
+                    1.75,
+                    2.0,
+                    1.75,
+                    1.875,
+                    2.0,
+                    2.125,
+                    1.875,
+                    2.0,
+                    2.0,
+                    2.0,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.125,
+                    2.25,
+                    1.875,
+                    1.875,
+                    1.875,
+                    1.625,
+                    1.75,
+                    1.5,
+                    1.625,
+                    2.0,
+                    2.0,
+                    1.875,
+                    2.0,
+                    2.0,
+                    2.375,
+                    1.875,
+                    2.0,
+                    2.125,
+                    2.0,
+                    2.0,
+                    2.125,
+                    2.375,
+                    2.5,
+                    2.375,
+                    2.25,
+                    2.25,
+                    2.5,
+                    2.0,
+                    2.0,
+                    2.0,
+                    1.875
                   ]
                 }
               }
@@ -4027,7 +4238,7 @@
         "deviceRef": {
           "deviceId": "0e030000-0084-0000-0000-00001d96a23a"
         },
-        "state": 1531445219,
+        "state": 1353581362,
         "samples": [
           {
             "heartRate": 76,
@@ -30538,6 +30749,66 @@
             "heartRate": 75,
             "offsetMillis": 68779000,
             "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 77,
+            "offsetMillis": 69080000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 83,
+            "offsetMillis": 69381000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 80,
+            "offsetMillis": 69681000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 76,
+            "offsetMillis": 69981000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 71,
+            "offsetMillis": 70281000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 78,
+            "offsetMillis": 70581000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 77,
+            "offsetMillis": 70881000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 73,
+            "offsetMillis": 71181000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 75,
+            "offsetMillis": 71481000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 84,
+            "offsetMillis": 71782000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 84,
+            "offsetMillis": 72083000,
+            "triggerType": "TRIGGER_TIMED_247"
+          },
+          {
+            "heartRate": 85,
+            "offsetMillis": 72383000,
+            "triggerType": "TRIGGER_TIMED_247"
           }
         ]
       }
@@ -30958,20 +31229,20 @@
   },
   "daily_activity_summary_v3": {
     "start_time": "2027-01-01T00:00",
-    "end_time": "2027-01-01T19:08",
-    "active_duration": "PT9H42M",
-    "inactive_duration": "PT1H58M30S",
-    "daily_activity": 120.66,
-    "calories": 3435,
-    "active_calories": 1799,
-    "steps": 5883,
+    "end_time": "2027-01-01T20:08:30",
+    "active_duration": "PT10H37M",
+    "inactive_duration": "PT2H4M",
+    "daily_activity": 121.0,
+    "calories": 3612,
+    "active_calories": 1885,
+    "steps": 5905,
     "inactivity_alert_count": 0,
-    "distance_from_steps": 3499.08,
+    "distance_from_steps": 3510.03,
     "samples": {
       "date": "2027-01-01",
       "steps": {
         "interval_ms": 60000,
-        "total_steps": 5883,
+        "total_steps": 5905,
         "samples": [
           {
             "steps": 0,
@@ -32384,6 +32655,62 @@
           {
             "steps": 0,
             "timestamp": "2027-01-01T19:08"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2027-01-01T19:09"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2027-01-01T19:10"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2027-01-01T19:14"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2027-01-01T19:15"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2027-01-01T19:24"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2027-01-01T19:25"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2027-01-01T19:30"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2027-01-01T19:31"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2027-01-01T19:35"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2027-01-01T19:36"
+          },
+          {
+            "steps": 4,
+            "timestamp": "2027-01-01T19:38"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2027-01-01T19:39"
+          },
+          {
+            "steps": 2,
+            "timestamp": "2027-01-01T19:49"
+          },
+          {
+            "steps": 0,
+            "timestamp": "2027-01-01T19:50"
           }
         ]
       },
@@ -32799,6 +33126,30 @@
           },
           {
             "timestamp": "2027-01-01T18:46:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2027-01-01T19:37:30",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2027-01-01T19:38:30",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2027-01-01T19:46:30",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2027-01-01T19:48",
+            "zone": "LIGHT"
+          },
+          {
+            "timestamp": "2027-01-01T19:49:30",
+            "zone": "SEDENTARY"
+          },
+          {
+            "timestamp": "2027-01-01T19:52:30",
             "zone": "LIGHT"
           }
         ]
