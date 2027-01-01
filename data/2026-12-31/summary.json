@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "fetched_at": "2027-01-01T16:58:41.698052+01:00",
+  "fetched_at": "2027-01-01T19:22:49.126908+01:00",
   "data_status": {
     "daily_energy_complete": true,
     "status": "complete",
@@ -19,9 +19,9 @@
     "source": "Polar v3 daily activity summary"
   },
   "continuous_hr": {
-    "samples": 7182,
+    "samples": 7218,
     "min_bpm": 47,
-    "avg_bpm": 99.2,
+    "avg_bpm": 99.1,
     "max_bpm": 126
   },
   "training_sessions": [
@@ -84,10 +84,10 @@
     "nightly_recharge_v3": 200
   },
   "closure_gate": {
-    "status": "WAITING_FOR_POLAR_SYNC",
-    "ready_for_day_close": false,
-    "reason": "Vorheriger Snapshot war noch unvollständig; Stabilitätsbestätigung fehlt.",
-    "stable_for_minutes": null,
+    "status": "READY",
+    "ready_for_day_close": true,
+    "reason": "Zwei vollständige, unveränderte Polar-Snapshots mit ausreichendem Zeitabstand bestätigt.",
+    "stable_for_minutes": 144.1,
     "required_stable_minutes": 30
   }
 }
